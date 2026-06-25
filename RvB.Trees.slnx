@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../RvB.Graphs/RvB.Graphs.csproj" />
+  <Project Path="RvB.Trees.csproj" />
+</Solution>
