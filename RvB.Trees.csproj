@@ -5,15 +5,30 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
+
+		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
+		<Title>Various graph tree data structures and algorithms</Title>
+		<Authors>rvanbelkum</Authors>
+		<Description>Various tree based data structures and algorithms</Description>
+		<PackageProjectUrl>https://github.com/rvanbelkum/RvB.Trees</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/rvanbelkum/RvB.Trees</RepositoryUrl>
+		<NeutralLanguage>en</NeutralLanguage>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://licenses.nuget.org/MIT</PackageProjectUrl>
+		<PackageReadmeFile>readme.md</PackageReadmeFile>
+		<PackageVersion>1.0.0</PackageVersion>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
-	  <None Remove=".gitattributes" />
-	  <None Remove=".gitignore" />
+		<None Remove=".gitattributes" />
+		<None Remove=".gitignore" />
+		<None Include="readme.md" Pack="true" PackagePath="\" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\RvB.Graphs\RvB.Graphs.csproj" />
+		<PackageReference Include="RvB.Graphs" Version="1.0.0" />
 	</ItemGroup>
 
 </Project>
